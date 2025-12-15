@@ -2,7 +2,7 @@
 
 ## Overview
 This repository showcases my personal portfolio with **three fully functional React applications**:  
-**To-Do App**, **Quiz App**, and **Weather App**.  
+**To-Do App**, **Quiz App**, and **Weather App**.   
 All apps are built with **React.js**, styled using **Tailwind CSS**, and integrated with **React Router** for smooth navigation.  
 The design is fully responsive and modern.
 
