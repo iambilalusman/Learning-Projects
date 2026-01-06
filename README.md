@@ -47,14 +47,18 @@ The design is fully responsive and modern.
 ## ⚙️ Setup Instructions
 
 1. **Clone the Repository:**
+   
    ```bash
    git clone https://github.com/yourusername/portfolio-apps.git
-2. **Install Dependencies:**
+3. **Install Dependencies:**
+   
    ```bash
    npm install
-3. **Run Locally:**
+5. **Run Locally:**
+   
    ```bash
    npm run dev
+   
 ---
 
 ## 📬 Contact
